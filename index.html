@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Siswa</title>
+    <link rel="stylesheet" href="desainflexbox.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <section class="login">
+        <h2>Login</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button onclick="loginAlert()">Masuk</button>
+    </section>
+
+    <!-- LANDING PAGE -->
+    <section class="container">
+        <img src="fotokalian.jpg" alt="Foto Saya" class="foto">
+        <h1>Caesar Mahameru Cakrabhuana</h1>
+        <h3>12 TJKT 2</h3>
+
+        <p class="deskripsi">
+            Saya adalah siswa yang tertarik di bidang teknologi dan pengembangan web.
+            Website ini adalah portofolio pribadi saya.
+        </p>
+
+        <button class="btn" onclick="hubungiSaya()">
+            Hubungi Saya
+        </button>
+
+        <!-- BONUS -->
+        <button class="btn-theme" onclick="toggleTheme()">
+            Ganti Tema
+        </button>
+    </section>
+
+    <script src="interaksi-ucapan.js"></script>
+</body>
+</html>

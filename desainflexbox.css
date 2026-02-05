@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    color: #333;
+}
+
+/* LOGIN */
+.login {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+.login input {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 80%;
+}
+
+.login button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* LANDING PAGE */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+}
+
+.foto {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.deskripsi {
+    margin: 15px 0;
+    max-width: 400px;
+}
+
+.btn {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* BONUS THEME */
+.dark {
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+.btn-theme {
+    background: #444;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .foto {
+        width: 120px;
+    }
+
+    .deskripsi {
+        font-size: 14px;
+    }
+}
+
